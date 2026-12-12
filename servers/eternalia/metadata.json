@@ -1,0 +1,33 @@
+{
+    "id": "eternalia",
+    "name": "Eternalia Network",
+    "description": "Comunidad hispana de Survival con contenido personalizado, compatible con Java y Bedrock.",
+    "addresses": [
+        "mc.eternalia.net"
+    ],
+    "primaryAddress": "mc.eternalia.net",
+    "minecraftVersions": [
+        "1.21.*",
+        "26.*"
+    ],
+    "primaryMinecraftVersion": "1.21.8",
+    "primaryColor": "#b48cff",
+    "secondaryColor": "#f7c23b",
+    "primaryLanguage": "es",
+    "languages": [
+        "es"
+    ],
+    "primaryRegion": "NA",
+    "regions": [
+        "NA"
+    ],
+    "gameTypes": [
+        "Survival"
+    ],
+    "primaryGameType": "Survival",
+    "store": "https://tienda.eternalia.net",
+    "socials": {
+        "discord": "https://discord.gg/stcBXDFBRT"
+    },
+    "crossplay": true
+}
